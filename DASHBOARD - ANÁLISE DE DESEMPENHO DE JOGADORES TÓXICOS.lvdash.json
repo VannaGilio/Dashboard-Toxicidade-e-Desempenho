@@ -1,0 +1,1231 @@
+{
+  "datasets": [
+    {
+      "name": "8b125729",
+      "displayName": "dim_comportamento",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.dw_jogos_competitivos.dim_comportamento",
+        "dimensions": [
+          {
+            "name": "id_comportamento",
+            "expr": "source.id_comportamento",
+            "displayName": "Id Comportamento"
+          },
+          {
+            "name": "qntd_denuncias_recebidas",
+            "expr": "source.qntd_denuncias_recebidas",
+            "displayName": "Qntd Denuncias Recebidas"
+          },
+          {
+            "name": "abandono_de_partida",
+            "expr": "source.abandono_de_partida",
+            "displayName": "Abandono De Partida"
+          },
+          {
+            "name": "uso_chat_voz",
+            "expr": "source.uso_chat_voz",
+            "displayName": "Uso Chat Voz"
+          },
+          {
+            "name": "uso_chat_texto",
+            "expr": "source.uso_chat_texto",
+            "displayName": "Uso Chat Texto"
+          },
+          {
+            "name": "qntd_mensagens_toxicas",
+            "expr": "source.qntd_mensagens_toxicas",
+            "displayName": "Qntd Mensagens Toxicas"
+          },
+          {
+            "name": "recebimento_mute",
+            "expr": "source.recebimento_mute",
+            "displayName": "Recebimento Mute"
+          },
+          {
+            "name": "score_toxicidade",
+            "expr": "source.score_toxicidade",
+            "displayName": "Score Toxicidade"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "24170acc",
+      "displayName": "dim_jogador",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.dw_jogos_competitivos.dim_jogador",
+        "dimensions": [
+          {
+            "name": "id_jogador",
+            "expr": "source.id_jogador",
+            "displayName": "Id Jogador"
+          },
+          {
+            "name": "nickname",
+            "expr": "source.nickname",
+            "displayName": "Nickname"
+          },
+          {
+            "name": "pais",
+            "expr": "source.pais",
+            "displayName": "Pais"
+          },
+          {
+            "name": "rank",
+            "expr": "source.rank",
+            "displayName": "Rank"
+          },
+          {
+            "name": "nivel_conta",
+            "expr": "source.nivel_conta",
+            "displayName": "Nivel Conta"
+          },
+          {
+            "name": "tempo_experiencia",
+            "expr": "source.tempo_experiencia",
+            "displayName": "Tempo Experiencia"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "af75bd67",
+      "displayName": "dim_temporais_partida",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.dw_jogos_competitivos.dim_temporais_partida",
+        "dimensions": [
+          {
+            "name": "id_temporais_partida",
+            "expr": "source.id_temporais_partida",
+            "displayName": "Id Temporais Partida"
+          },
+          {
+            "name": "data_partida",
+            "expr": "source.data_partida",
+            "displayName": "Data Partida"
+          },
+          {
+            "name": "horario_partida",
+            "expr": "source.horario_partida",
+            "displayName": "Horario Partida"
+          },
+          {
+            "name": "dia_semana",
+            "expr": "source.dia_semana",
+            "displayName": "Dia Semana"
+          },
+          {
+            "name": "fim_de_semana",
+            "expr": "source.fim_de_semana",
+            "displayName": "Fim De Semana"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "5d73034b",
+      "displayName": "fato_partida",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.dw_jogos_competitivos.fato_partida",
+        "dimensions": [
+          {
+            "name": "id_partida",
+            "expr": "source.id_partida",
+            "displayName": "Id Partida"
+          },
+          {
+            "name": "id_jogador",
+            "expr": "source.id_jogador",
+            "displayName": "Id Jogador"
+          },
+          {
+            "name": "kills",
+            "expr": "source.kills",
+            "displayName": "Kills"
+          },
+          {
+            "name": "assistencias",
+            "expr": "source.assistencias",
+            "displayName": "Assistencias"
+          },
+          {
+            "name": "mortes",
+            "expr": "source.mortes",
+            "displayName": "Mortes"
+          },
+          {
+            "name": "tempo_duracao",
+            "expr": "source.tempo_duracao",
+            "displayName": "Tempo Duracao"
+          },
+          {
+            "name": "vitoria_derrota",
+            "expr": "source.vitoria_derrota",
+            "displayName": "Vitoria Derrota"
+          },
+          {
+            "name": "mvp",
+            "expr": "source.mvp",
+            "displayName": "Mvp"
+          },
+          {
+            "name": "modo_jogo",
+            "expr": "source.modo_jogo",
+            "displayName": "Modo Jogo"
+          },
+          {
+            "name": "id_comportamento",
+            "expr": "source.id_comportamento",
+            "displayName": "Id Comportamento"
+          },
+          {
+            "name": "id_temporais_partida",
+            "expr": "source.id_temporais_partida",
+            "displayName": "Id Temporais Partida"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ff6f269e",
+      "displayName": "Toxicidade e Desempenho",
+      "queryLines": [
+        "USE dw_jogos_competitivos;\r\n",
+        "SELECT\r\n",
+        "    CASE\r\n",
+        "        WHEN dc.score_toxicidade >= 65 THEN 'Alta   (≥ 65)'\r\n",
+        "        WHEN dc.score_toxicidade >= 30 THEN 'Média  (30–64)'\r\n",
+        "        ELSE 'Baixa  (< 30)'\r\n",
+        "    END AS faixa_toxicidade,\r\n",
+        "\r\n",
+        "    COUNT(fp.id_partida) AS total_partidas,\r\n",
+        "    ROUND(AVG(fp.kills), 2) AS media_kills,\r\n",
+        "    ROUND(AVG(fp.mortes), 2) AS media_mortes,\r\n",
+        "    ROUND(AVG(fp.assistencias), 2) AS media_assistencias,\r\n",
+        "    ROUND(AVG(CASE \r\n",
+        "\t\t\t\tWHEN fp.vitoria_derrota THEN 1.0 \r\n",
+        "                ELSE 0 \r\n",
+        "\t\t\tEND) * 100, 1) AS taxa_vitoria_pct\r\n",
+        "\r\n",
+        "FROM fato_partida fp\r\n",
+        "INNER JOIN dim_comportamento dc \r\n",
+        "ON dc.id_comportamento = fp.id_comportamento\r\n",
+        "GROUP BY faixa_toxicidade\r\n",
+        "ORDER BY MIN(dc.score_toxicidade) DESC;"
+      ]
+    },
+    {
+      "name": "f00d6687",
+      "displayName": "Modo de jogo com mais Toxicos",
+      "queryLines": [
+        "USE dw_jogos_competitivos;\r\n",
+        "SELECT\r\n",
+        "    fp.modo_jogo,\r\n",
+        "    COUNT(fp.id_partida) AS total_partidas,\r\n",
+        "    ROUND(AVG(dc.score_toxicidade), 2) AS score_medio_toxicidade,\r\n",
+        "    SUM(dc.qntd_denuncias_recebidas) AS total_denuncias,\r\n",
+        "    ROUND(AVG(dc.qntd_denuncias_recebidas), 2) AS media_denuncias_por_partida,\r\n",
+        "    SUM(dc.qntd_mensagens_toxicas) AS total_msgs_toxicas,\r\n",
+        "    ROUND(AVG(dc.qntd_mensagens_toxicas), 2) AS media_msgs_toxicas,\r\n",
+        "    ROUND(AVG(dc.recebimento_mute * 1.0), 2) AS media_mutes,\r\n",
+        "    ROUND(SUM(CASE WHEN dc.uso_chat_texto THEN 1 \r\n",
+        "\t\t\t    ELSE 0 \r\n",
+        "\t\t\t  END)* 100.0 / COUNT(*), 2) AS pct_uso_chat_texto\r\n",
+        "\r\n",
+        "FROM fato_partida fp\r\n",
+        "INNER JOIN dim_comportamento dc \r\n",
+        "ON dc.id_comportamento = fp.id_comportamento\r\n",
+        "GROUP BY fp.modo_jogo\r\n",
+        "ORDER BY score_medio_toxicidade DESC;"
+      ]
+    },
+    {
+      "name": "8861216a",
+      "displayName": "Toxicos possuem mais MVP?",
+      "queryLines": [
+        "USE dw_jogos_competitivos;\r\n",
+        "SELECT\r\n",
+        "    CASE\r\n",
+        "        WHEN dc.score_toxicidade >= 65 THEN 'Alta   (≥ 65)'\r\n",
+        "        WHEN dc.score_toxicidade >= 30 THEN 'Média  (30–64)'\r\n",
+        "        ELSE 'Baixa  (< 30)'\r\n",
+        "    END AS faixa_toxicidade,\r\n",
+        "\r\n",
+        "    COUNT(fp.id_partida) AS total_partidas,\r\n",
+        "    SUM(CASE WHEN fp.mvp THEN 1 ELSE 0 END)         AS total_mvps,\r\n",
+        "    ROUND(\r\n",
+        "        SUM(CASE WHEN fp.mvp THEN 1.0 ELSE 0 END)\r\n",
+        "        / COUNT(fp.id_partida) * 100, 1\r\n",
+        "    )                                               AS taxa_mvp_pct,\r\n",
+        "    ROUND(AVG(fp.kills),  2)                        AS media_kills,\r\n",
+        "    ROUND(AVG(fp.kills * 1.0\r\n",
+        "          / NULLIF(fp.mortes, 0)), 2)               AS media_kd_ratio\r\n",
+        "\r\n",
+        "FROM       fato_partida      fp\r\n",
+        "INNER JOIN dim_comportamento dc ON dc.id_comportamento = fp.id_comportamento\r\n",
+        "\r\n",
+        "GROUP BY faixa_toxicidade\r\n",
+        "ORDER BY taxa_mvp_pct DESC;"
+      ]
+    },
+    {
+      "name": "c5d8cba9",
+      "displayName": "Quais dias da semana concentram mais jogadores tóxicos?",
+      "queryLines": [
+        "USE dw_jogos_competitivos;\r\n",
+        "SELECT\r\n",
+        "    dt.dia_semana,\r\n",
+        "    dt.fim_de_semana,\r\n",
+        "\r\n",
+        "    COUNT(fp.id_partida)                              AS total_partidas,\r\n",
+        "    ROUND(AVG(dc.score_toxicidade),          2)       AS score_medio_toxicidade,\r\n",
+        "    SUM(dc.qntd_denuncias_recebidas)                  AS total_denuncias,\r\n",
+        "    ROUND(AVG(dc.qntd_denuncias_recebidas),  2)       AS media_denuncias,\r\n",
+        "    ROUND(\r\n",
+        "        SUM(CASE WHEN dc.abandono_de_partida\r\n",
+        "                 THEN 1.0 ELSE 0 END)\r\n",
+        "        / COUNT(*) * 100, 1\r\n",
+        "    )                                                 AS taxa_abandono_pct,\r\n",
+        "    ROUND(AVG(dc.qntd_mensagens_toxicas),    2)       AS media_msgs_toxicas\r\n",
+        "\r\n",
+        "FROM       fato_partida          fp\r\n",
+        "INNER JOIN dim_comportamento     dc ON dc.id_comportamento     = fp.id_comportamento\r\n",
+        "INNER JOIN dim_temporais_partida dt ON dt.id_temporais_partida = fp.id_temporais_partida\r\n",
+        "\r\n",
+        "GROUP BY dt.dia_semana, dt.fim_de_semana\r\n",
+        "ORDER BY score_medio_toxicidade DESC;"
+      ]
+    },
+    {
+      "name": "b0b3f515",
+      "displayName": "Quais períodos do dia apresentam maior índice de toxicidade?",
+      "queryLines": [
+        "USE dw_jogos_competitivos;\r\n",
+        "SELECT\r\n",
+        "    CASE\r\n",
+        "        WHEN EXTRACT(HOUR FROM dt.horario_partida) BETWEEN  0 AND  5\r\n",
+        "            THEN '1 – Madrugada (00h–05h)'\r\n",
+        "        WHEN EXTRACT(HOUR FROM dt.horario_partida) BETWEEN  6 AND 11\r\n",
+        "            THEN '2 – Manhã     (06h–11h)'\r\n",
+        "        WHEN EXTRACT(HOUR FROM dt.horario_partida) BETWEEN 12 AND 17\r\n",
+        "            THEN '3 – Tarde     (12h–17h)'\r\n",
+        "        ELSE\r\n",
+        "            '4 – Noite     (18h–23h)'\r\n",
+        "    END                                              AS periodo_do_dia,\r\n",
+        "\r\n",
+        "    COUNT(fp.id_partida)                             AS total_partidas,\r\n",
+        "    ROUND(AVG(dc.score_toxicidade),         2)       AS score_medio_toxicidade,\r\n",
+        "    SUM(dc.qntd_denuncias_recebidas)                 AS total_denuncias,\r\n",
+        "    ROUND(AVG(dc.qntd_denuncias_recebidas), 2)       AS media_denuncias,\r\n",
+        "    SUM(dc.qntd_mensagens_toxicas)                   AS total_msgs_toxicas,\r\n",
+        "    ROUND(AVG(dc.qntd_mensagens_toxicas),   2)       AS media_msgs_toxicas\r\n",
+        "\r\n",
+        "FROM       fato_partida          fp\r\n",
+        "INNER JOIN dim_comportamento     dc ON dc.id_comportamento    = fp.id_comportamento\r\n",
+        "INNER JOIN dim_temporais_partida dt ON dt.id_temporais_partida = fp.id_temporais_partida\r\n",
+        "\r\n",
+        "GROUP BY periodo_do_dia\r\n",
+        "ORDER BY periodo_do_dia;"
+      ]
+    },
+    {
+      "name": "605e70df",
+      "displayName": "Quais ranks possuem os jogadores mais tóxicos?",
+      "queryLines": [
+        "USE dw_jogos_competitivos;\r\n",
+        "SELECT\r\n",
+        "    dj.rank,\r\n",
+        "    CASE\r\n",
+        "        WHEN dj.rank = 'Ferro'       THEN 1\r\n",
+        "        WHEN dj.rank = 'Bronze'      THEN 2\r\n",
+        "        WHEN dj.rank = 'Prata'       THEN 3\r\n",
+        "        WHEN dj.rank = 'Ouro'        THEN 4\r\n",
+        "        WHEN dj.rank = 'Platina'     THEN 5\r\n",
+        "        WHEN dj.rank = 'Diamante'    THEN 6\r\n",
+        "        WHEN dj.rank = 'Ascendente'  THEN 7\r\n",
+        "        WHEN dj.rank = 'Imortal'     THEN 8\r\n",
+        "        WHEN dj.rank = 'Radiante'    THEN 9\r\n",
+        "    END AS ordem_rank,\r\n",
+        "\r\n",
+        "    COUNT(fp.id_partida) AS total_partidas,\r\n",
+        "    ROUND(AVG(dc.score_toxicidade), 2) AS score_medio_toxicidade,\r\n",
+        "    SUM(dc.qntd_denuncias_recebidas) AS total_denuncias,\r\n",
+        "    ROUND(AVG(dc.qntd_denuncias_recebidas), 2) AS media_denuncias,\r\n",
+        "    ROUND(AVG(dc.qntd_mensagens_toxicas), 2) AS media_msgs_toxicas,\r\n",
+        "    ROUND(\r\n",
+        "        AVG(\r\n",
+        "            CASE\r\n",
+        "                WHEN dc.recebimento_mute = 1\r\n",
+        "                THEN 1.0\r\n",
+        "                ELSE 0\r\n",
+        "            END) * 100, 2) AS taxa_mute_pct\r\n",
+        "\r\n",
+        "FROM fato_partida fp\r\n",
+        "INNER JOIN dim_comportamento dc\r\n",
+        "ON dc.id_comportamento = fp.id_comportamento\r\n",
+        "INNER JOIN dim_jogador dj\r\n",
+        "ON dj.id_jogador = fp.id_jogador\r\n",
+        "GROUP BY dj.rank\r\n",
+        "ORDER BY ordem_rank ASC;"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "name": "be57914f",
+      "displayName": "DASHBOARDS",
+      "layout": [
+        {
+          "widget": {
+            "name": "q1",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "ff6f269e",
+                  "fields": [
+                    {
+                      "name": "faixa_toxicidade",
+                      "expression": "`faixa_toxicidade`"
+                    },
+                    {
+                      "name": "total_partidas",
+                      "expression": "`total_partidas`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "frame": {
+                "showTitle": true,
+                "title": "PARTIDAS POSSUEM MUITOS JOGADORES TÓXICOS"
+              },
+              "mark": {
+                "colors": [
+                  "#933FED",
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 2
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 3
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 4
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 5
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 6
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 7
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 8
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 9
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 10
+                  }
+                ]
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "faixa_toxicidade",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "total_partidas",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 1,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "t",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "f00d6687",
+                  "fields": [
+                    {
+                      "name": "modo_jogo",
+                      "expression": "`modo_jogo`"
+                    },
+                    {
+                      "name": "sum(score_medio_toxicidade)",
+                      "expression": "SUM(`score_medio_toxicidade`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "frame": {
+                "showTitle": true,
+                "title": "TOXICIDADE NO SEM CLASSIFICAÇÃO"
+              },
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(score_medio_toxicidade)"
+                },
+                "target": {
+                  "fieldName": "modo_jogo"
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 9,
+            "y": 1,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "m",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "8861216a",
+                  "fields": [
+                    {
+                      "name": "total_mvps",
+                      "expression": "`total_mvps`"
+                    },
+                    {
+                      "name": "faixa_toxicidade",
+                      "expression": "`faixa_toxicidade`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "frame": {
+                "showTitle": true,
+                "title": "TÓXICOS RECEBEM MAIS O MVP"
+              },
+              "widgetType": "pie",
+              "encodings": {
+                "angle": {
+                  "fieldName": "total_mvps",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "faixa_toxicidade",
+                  "scale": {
+                    "type": "categorical",
+                    "mappings": [
+                      {
+                        "value": "Alta   (≥ 65)",
+                        "color": "#4E0076"
+                      },
+                      {
+                        "value": "Baixa  (< 30)",
+                        "color": "#9E5FBD"
+                      },
+                      {
+                        "value": "Média  (30–64)",
+                        "color": "#D0B7F9"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 1,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "quais",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5d8cba9",
+                  "fields": [
+                    {
+                      "name": "dia_semana",
+                      "expression": "`dia_semana`"
+                    },
+                    {
+                      "name": "score_medio_toxicidade",
+                      "expression": "`score_medio_toxicidade`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "frame": {
+                "showTitle": true,
+                "title": "QUAIS DIAS DA SEMANA CONCENTRAM MAIS JOGADORES TÓXICOS"
+              },
+              "mark": {
+                "colors": [
+                  "#933FED",
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 2
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 3
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 4
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 5
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 6
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 7
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 8
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 9
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 10
+                  }
+                ]
+              },
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "dia_semana",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "score_medio_toxicidade",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 7,
+            "width": 6,
+            "height": 8
+          }
+        },
+        {
+          "widget": {
+            "name": "t1",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "ff6f269e",
+                  "fields": [
+                    {
+                      "name": "taxa_vitoria_pct",
+                      "expression": "`taxa_vitoria_pct`"
+                    },
+                    {
+                      "name": "faixa_toxicidade",
+                      "expression": "`faixa_toxicidade`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "frame": {
+                "showTitle": true,
+                "title": "TAXA DE VITÓRIA"
+              },
+              "mark": {
+                "colors": [
+                  "#8388BF",
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 2
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 3
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 4
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 5
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 6
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 7
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 8
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 9
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 10
+                  }
+                ]
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "taxa_vitoria_pct",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "y": {
+                  "fieldName": "faixa_toxicidade",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 1,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "t2",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "f00d6687",
+                  "fields": [
+                    {
+                      "name": "modo_jogo",
+                      "expression": "`modo_jogo`"
+                    },
+                    {
+                      "name": "total_denuncias",
+                      "expression": "`total_denuncias`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "frame": {
+                "showTitle": true,
+                "title": "TOTAL DE DENUNCIAS EM CADA MODO DE JOGO"
+              },
+              "mark": {
+                "colors": [
+                  "#5C248E",
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 2
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 3
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 4
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 5
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 6
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 7
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 8
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 9
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 10
+                  }
+                ]
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "modo_jogo",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "total_denuncias",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 9,
+            "y": 3,
+            "width": 3,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "quais-ranks-possuem-os-jogadores-mais-toxicos",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "605e70df",
+                  "fields": [
+                    {
+                      "name": "score_medio_toxicidade",
+                      "expression": "`score_medio_toxicidade`"
+                    },
+                    {
+                      "name": "rank",
+                      "expression": "`rank`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "frame": {
+                "showTitle": true,
+                "title": "QUAIS RANKS POSSUEM MAIS JOGADORES TÓXICOS",
+                "showDescription": false,
+                "headerAlignment": "left"
+              },
+              "mark": {
+                "colors": [
+                  "#3E3653",
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 2
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 3
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 4
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 5
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 6
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 7
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 8
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 9
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 10
+                  }
+                ]
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "score_medio_toxicidade",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "y": {
+                  "fieldName": "rank",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 7,
+            "width": 5,
+            "height": 8
+          }
+        },
+        {
+          "widget": {
+            "name": "89a76d9b",
+            "multilineTextboxSpec": {
+              "lines": [
+                "# <span style=\"text-align:center;display:block\"><span style=\"font-size: 32px;font-family: Courier New;\">DASHBOARD - ANÁLISE DE DESEMPENHO DE JOGADORES TÓXICOS</span></span>"
+              ]
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 1
+          }
+        },
+        {
+          "widget": {
+            "name": "me",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "ff6f269e",
+                  "fields": [
+                    {
+                      "name": "media_kills",
+                      "expression": "`media_kills`"
+                    },
+                    {
+                      "name": "faixa_toxicidade",
+                      "expression": "`faixa_toxicidade`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "frame": {
+                "showTitle": true,
+                "title": "MÉDIA DE KILLS POR TOXICIDADE"
+              },
+              "mark": {
+                "colors": [
+                  "#645689",
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 2
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 3
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 4
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 5
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 6
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 7
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 8
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 9
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 10
+                  }
+                ]
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "media_kills",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "y": {
+                  "fieldName": "faixa_toxicidade",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 15,
+            "width": 4,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "average-customers-per-month",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "b0b3f515",
+                  "fields": [
+                    {
+                      "name": "periodo_do_dia",
+                      "expression": "`periodo_do_dia`"
+                    },
+                    {
+                      "name": "score_medio_toxicidade",
+                      "expression": "`score_medio_toxicidade`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "frame": {
+                "showTitle": true,
+                "title": "HORÁRIOS QUE TEM MAIS TOXICOS"
+              },
+              "mark": {
+                "colors": [
+                  "#632EA4",
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 2
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 3
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 4
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 5
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 6
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 7
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 8
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 9
+                  },
+                  {
+                    "themeColorType": "visualizationColors",
+                    "position": 10
+                  }
+                ]
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "periodo_do_dia",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "score_medio_toxicidade",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 4,
+            "y": 15,
+            "width": 4,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "7836feda",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "8b125729",
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {}
+            }
+          },
+          "position": {
+            "x": 5,
+            "y": 24,
+            "width": 6,
+            "height": 6
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED"
+    },
+    "applyModeEnabled": false
+  }
+}
